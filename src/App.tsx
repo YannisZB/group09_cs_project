@@ -1,5 +1,16 @@
+import { Routes, Route } from 'react-router-dom'
+import NavBar from './components/NavBar.tsx'
+import Home from './pages/home.tsx'
+
 function App() {
-  return <h1>Waste Less</h1>
+  return (
+    <div>
+      <NavBar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+      </Routes>
+    </div>
+  )
 }
 
 export default App

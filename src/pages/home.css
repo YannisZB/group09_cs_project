@@ -1,0 +1,65 @@
+/* whole page: sections stacked with space between */
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* top section */
+.home-topsection h1 {
+  font-size: 34px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.home-topsection p {
+  max-width: 560px;
+  margin: 0 0 20px;
+  font-size: 18px;
+}
+
+.home-topsection-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* shared by both big buttons */
+.home-button {
+  display: inline-block;
+  padding: 22px 40px;
+  border: 2px solid transparent;
+  border-radius: var(--round-buttons);
+  text-decoration: none;
+  font-size: 18px;
+  color: var(--black);
+}
+
+.learning-activities-button {
+  background: var(--orange-button);
+}
+
+.learning-activities-button:hover {
+  filter: brightness(0.93);
+}
+
+.play-game-button {
+  border-color: var(--green);
+}
+
+.play-game-button:hover {
+  background: var(--green-card);
+}
+
+/* yellow "The issue" banner */
+.home-midtext {
+  background: var(--yellow);
+  padding: 14px 20px;
+}
+
+.home-midtext p {
+  margin: 0;
+  font-size: 18px;
+}
+

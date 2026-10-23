@@ -1,0 +1,48 @@
+/* NavBar*/
+.navbar {
+  background: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 12px;
+}
+
+/* Waste Less Title */
+.navbar-title {
+  color: white;
+  font-size: 24px;
+}
+
+/* List of links */
+.navbar-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page links */
+.navbar-link {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+}
+
+/* While hovering*/
+.navbar-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Active link */
+.navbar-link.active {
+  background: white;
+  color: var(--green);
+  font-weight: 700;
+}

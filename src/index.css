@@ -4,3 +4,9 @@ body {
   color: var(--black);
   font-family: var(--font);
 }
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
