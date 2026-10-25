@@ -4,7 +4,7 @@ import Home from './pages/home.tsx'
 
 function App() {
   return (
-    <div>
+    <div className="app">
       <NavBar />
       <Routes>
         <Route path="/" element={<Home />} />

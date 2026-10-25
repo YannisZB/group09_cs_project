@@ -25,9 +25,8 @@
   gap: 16px;
 }
 
-/* shared by both big buttons */
+/* shared by both buttons */
 .home-button {
-  display: inline-block;
   padding: 22px 40px;
   border: 2px solid transparent;
   border-radius: var(--round-buttons);
@@ -61,5 +60,56 @@
 .home-midtext p {
   margin: 0;
   font-size: 18px;
+}
+
+/* What you'll learn */
+.home-wyl {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 0 0 16px;
+}
+
+/* for small screens*/
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* all 3 cards */
+.home-card {
+  display: block;
+  padding: 20px 24px;
+  border: 1px solid;
+  border-radius: var(--round-card);
+}
+
+.home-card h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.home-card p {
+  margin: 0;
+}
+
+/* colours for each card */
+.home-card-orange {
+  background: var(--orange-card);
+  border-color: var(--orange-border);
+  color: var(--orange-text);
+}
+
+.home-card-blue {
+  background: var(--blue-card);
+  border-color: var(--blue-border);
+  color: var(--blue-text);
+}
+
+.home-card-green {
+  background: var(--green-card);
+  border-color: var(--green-border);
+  color: var(--green-text);
 }
 
