@@ -1,0 +1,26 @@
+:root {
+  /* colours */
+  --green: #1B7F45;
+  --green-card: #DDF1E4;
+  --green-cards-border: #00FF59;
+  --green-text: #0F4D29;
+  --orange-button: #F28C28;
+  --orange-card: #FEEBD3;
+  --orange-cards-border: #FF8E00;
+  --orange-text: #6B3300;
+  --blue: #1B93AE;
+  --blue-card: #E3F0FB;
+  --blue-cards-border: #008AFF;
+  --blue-text: #124A7C;
+  --yellow: #FFF3C4;
+  --cream: #FFF8EC;
+  --black: #000000;
+
+/* shape */
+--round-nav: 10px;
+--round-card: 45px;
+--round-buttons: 999px;
+
+  /* text */
+  --font: 'Inter', system-ui, sans-serif;
+}
