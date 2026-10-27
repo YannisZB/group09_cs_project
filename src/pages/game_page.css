@@ -44,8 +44,21 @@
 
 .game-gamesection {
     border: 2px solid;
-    height: 100px;
-    
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    position: relative;
 }
 
+.game-gamesection canvas {
+    display: block;
+}
 
+.game-gamesection p {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}r
