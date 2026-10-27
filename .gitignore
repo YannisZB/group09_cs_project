@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# run npm build to make own, need to remove to avoid known error 
+package-lock.json
