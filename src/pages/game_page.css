@@ -53,12 +53,3 @@
 .game-gamesection canvas {
     display: block;
 }
-
-.game-gamesection p {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0;
-}r
