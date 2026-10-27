@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import './game_page.css'
+import './game_pages.css'
 
 function Game_Page() {
     return(
@@ -11,19 +11,25 @@ function Game_Page() {
                     *small intro to game*
                 </p>
 
-            <div className="game-topsection-button">
-                <Link to="/food-usage" className="game-button game-information-button">
-                    Learn more about the game here!
-                </Link>
+            
+        </section>
+
+        <section className='game-midsection'>
+            <div className="game-gamebox">
+                <p>
+                    *insert game here*    
+                </p>   
             </div>
         </section>
 
-      <section className="game-gamesection">
-        <p>
-        *insert game here*    
-        </p>   
-      </section>
-    
+        <section className='game-bottomsection'>
+            <p className='game-bottomsection-link'>
+                <Link to="/game_information" className="game game-link">
+                    Learn more about the game here!
+                </Link>
+            </p>
+        </section>
+
     </main>
 
     )
