@@ -1,0 +1,52 @@
+import { Link } from 'react-router-dom'
+import { Unity, useUnityContext } from 'react-unity-webgl'
+import './game_page.css'
+
+function Game_Page() {
+    // Points at the Unity build files in public/unity/
+    // If you named your build folder something other than FoodWasteGame, change the names here to match.
+    const { unityProvider, isLoaded, loadingProgression } = useUnityContext({
+        loaderUrl: '/unity/FoodWasteGame.loader.js',
+        dataUrl: '/unity/FoodWasteGame.data',
+        frameworkUrl: '/unity/FoodWasteGame.framework.js',
+        codeUrl: '/unity/FoodWasteGame.wasm',
+    })
+
+    return(
+    <main className="game">
+
+        <section className="game-topsection">
+            <h1>*Food Waste Game Name*</h1>
+                <p>
+                    *small intro to game*
+                </p>
+
+            <div className="game-topsection-button">
+                <Link to="/food-usage" className="game-button game-information-button">
+                    Learn more about the game here!
+                </Link>
+            </div>
+        </section>
+
+      <section className="game-gamesection">
+        {!isLoaded && (
+            <p>Loading game... {Math.round(loadingProgression * 100)}%</p>
+        )}
+
+        <Unity
+            unityProvider={unityProvider}
+            style={{
+                width: '100%',
+                maxWidth: 960,
+                aspectRatio: '16 / 9',
+                visibility: isLoaded ? 'visible' : 'hidden',
+            }}
+        />
+      </section>
+
+    </main>
+
+    )
+}
+
+export default Game_Page

@@ -1,0 +1,73 @@
+/* whole page: title, the 2 cards, then the green box */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* title in the middle of the page */
+.info-title {
+  text-align: center;
+  font-size: 34px;
+  margin: 0 0 8px;
+}
+
+/* 2 cards next to each other, they stack on small screens */
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* both stat cards */
+.info-card {
+  display: block;
+  padding: 24px 28px;
+  border: 1px solid;
+  border-radius: var(--round-card);
+  text-align: center;
+}
+
+.info-card p {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+/* the last line does not need a gap under it */
+.info-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* makes the numbers bigger than the rest of the sentence */
+.info-stat {
+  font-size: 26px;
+}
+
+/* colours for each card */
+.info-card-orange {
+  background: var(--orange-card);
+  border-color: var(--orange-cards-border);
+  color: var(--orange-text);
+}
+
+.info-card-blue {
+  background: var(--blue-card);
+  border-color: var(--blue-cards-border);
+  color: var(--blue-text);
+}
+
+/* green box at the bottom */
+.info-bottomtext {
+  background: var(--green-card);
+  border: 1px solid var(--green-cards-border);
+  border-radius: var(--round-card);
+  padding: 20px 24px;
+  min-height: 120px;
+  color: var(--green-text);
+}
+
+.info-bottomtext p {
+  margin: 0;
+  font-size: 18px;
+}
