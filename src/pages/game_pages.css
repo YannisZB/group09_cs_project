@@ -45,8 +45,12 @@
 
 .game-gamebox {
     border: 2px solid;
-    height: 100px;
-    
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    position: relative;
 }
 
-
+.game-gamesection canvas {
+    display: block;
+}
