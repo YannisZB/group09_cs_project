@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import './game_pages.css'
+import './game_page.css'
 
 function Game_Information() {
     return(

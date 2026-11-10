@@ -14,34 +14,11 @@ function Game_Page() {
 
     return(
     <main className="game">
-
-        <section className="game-topsection">
-            <h1>*Food Waste Game Name*</h1>
-                <p>
-                    *small intro to game*
-                </p>
-
-            
-        </section>
-
-        <section className='game-midsection'>
-            <div className="game-gamebox">
-                <p>
-                    *insert game here*    
-                </p>   
-            </div>
-        </section>
-
       <section className="game-gamesection">
-        {!isLoaded && (
-            <p>Loading game... {Math.round(loadingProgression * 100)}%</p>
-        )}
-
         <Unity
             unityProvider={unityProvider}
             style={{
                 width: '100%',
-                maxWidth: 960,
                 aspectRatio: '16 / 9',
                 visibility: isLoaded ? 'visible' : 'hidden',
             }}
