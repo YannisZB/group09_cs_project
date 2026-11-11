@@ -4,7 +4,7 @@ import Home from './pages/home.tsx'
 import Charity from './pages/charity.tsx'
 import Info from './pages/info.tsx'
 import Game_Page from './pages/game_page.tsx'
-
+import Game_Information from './pages/game_information.tsx'
 function App() {
   return (
     <div className="app">
@@ -14,6 +14,7 @@ function App() {
         <Route path="/charities" element={<Charity />} />
         <Route path="/info" element={<Info />} />
         <Route path='/game' element={<Game_Page/>} />
+        <Route path = '/game_information' element = {<Game_Information/>} />
       </Routes>
     </div>
   )

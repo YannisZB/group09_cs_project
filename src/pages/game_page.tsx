@@ -21,10 +21,14 @@ function Game_Page() {
                     *small intro to game*
                 </p>
 
-            <div className="game-topsection-button">
-                <Link to="/food-usage" className="game-button game-information-button">
-                    Learn more about the game here!
-                </Link>
+            
+        </section>
+
+        <section className='game-midsection'>
+            <div className="game-gamebox">
+                <p>
+                    *insert game here*    
+                </p>   
             </div>
         </section>
 
