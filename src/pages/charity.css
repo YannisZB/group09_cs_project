@@ -1,0 +1,78 @@
+/* whole page */
+.charity {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 24px;
+}
+
+/* title and the bit under it */
+.charity-topsection {
+  text-align: center;
+}
+
+.charity-topsection h1 {
+  font-size: 34px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.charity-topsection p {
+  max-width: 560px;
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+/* for small screens*/
+.charity-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+/* all 3 cards */
+.charity-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  min-height: 380px;
+  padding: 30px 24px;
+  background: white;
+  border: 1px solid var(--black);
+  border-radius: var(--round-card);
+}
+
+/* logo and name next to each other */
+.charity-card-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* grey circle until we have the real logos */
+.charity-logo {
+  width: 60px;
+  height: 60px;
+  background: #D9D9D9;
+  border-radius: 50%;
+}
+
+.charity-card h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 400;
+}
+
+.charity-card p {
+  margin: 0;
+  text-align: center;
+}
+
+.charity-link {
+  color: var(--black);
+}
+
+.charity-link:hover {
+  color: var(--green);
+}
