@@ -1,0 +1,135 @@
+/* whole page */
+.recycling {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* title in the middle */
+.recycling-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* blue box under the title */
+.recycling-infobox {
+  background: var(--blue-card);
+  border: 1px solid var(--blue-cards-border);
+  border-radius: var(--round-card);
+  padding: 20px 28px;
+  color: var(--blue-text);
+}
+
+.recycling-infobox p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.recycling-infobox-bold {
+  font-weight: 700;
+}
+
+/* little line above the lesson card */
+.recycling-scrolltext {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* the lesson card, picture on the left and arrow on the right */
+.recycling-lesson {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 20px 28px;
+  background: white;
+  border: 1px solid var(--black);
+  border-radius: var(--round-card);
+}
+
+.recycling-lesson-picture {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+/* the text grows so the arrow gets pushed to the end */
+.recycling-lesson-text {
+  flex-grow: 1;
+}
+
+.recycling-lesson-text h2 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.recycling-lesson-text p {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* arrow that moves to the next lesson */
+.recycling-arrow {
+  background: none;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.recycling-arrow:hover {
+  color: var(--green);
+}
+
+/* blue button that sends you to the game */
+.recycling-gamebutton {
+  align-self: center;
+  max-width: 420px;
+  padding: 16px 28px;
+  background: var(--blue);
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.recycling-gamebutton:hover {
+  filter: brightness(0.93);
+}
+
+/* previous on the left, next on the right */
+.recycling-bottombuttons {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* both bottom buttons */
+.recycling-button {
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  border-radius: var(--round-buttons);
+  text-decoration: none;
+  font-size: 18px;
+  color: var(--black);
+}
+
+.recycling-previous {
+  border-color: var(--green);
+}
+
+.recycling-previous:hover {
+  background: var(--green-card);
+}
+
+.recycling-next {
+  background: var(--orange-button);
+}
+
+.recycling-next:hover {
+  filter: brightness(0.93);
+}
