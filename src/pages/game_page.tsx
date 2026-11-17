@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Unity, useUnityContext } from 'react-unity-webgl'
-import './game_pages.css'
+import './game_page.css'
 
 function Game_Page() {
     // Points at the Unity build files in public/unity/
