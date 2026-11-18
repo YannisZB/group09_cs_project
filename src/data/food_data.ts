@@ -1,17 +1,18 @@
-//import milkImg from '../assets/milk.svg'
-//import breadImg from '../assets/bread.svg'
-//import bananaImg from '../assets/banana.svg'
-//import appleImg from '../assets/apple.svg'
-//import carrotImg from '../assets/carrot.svg'
-//import potatoImg from '../assets/potato.svg'
-//import eggImg from '../assets/egg.svg'
-//import chickenImg from '../assets/chicken.svg'
-//import cheeseImg from '../assets/cheese.svg'
-//import tomatoImg from '../assets/tomato.svg'
+import milkImg from '../assets/milk.svg'
+import breadImg from '../assets/bread.svg'
+import bananaImg from '../assets/banana.svg'
+import appleImg from '../assets/apple.svg'
+import carrotImg from '../assets/carrot.svg'
+import potatoImg from '../assets/potato.svg'
+import eggImg from '../assets/egg.svg'
+import chickenImg from '../assets/chicken.svg'
+import cheeseImg from '../assets/cheese.svg'
+import tomatoImg from '../assets/tomato.svg'
 
 export type Food = {
   name: string
   image?: string
+  colour?: string
   storage_tips: string[]
   use_up_ideas: string[]
 }
@@ -19,7 +20,8 @@ export type Food = {
 export const foods: Food[] = [
   {
     name: 'Milk',
-    //image: milkImg,
+    image: milkImg,
+    colour: '#E3F0FB',
     storage_tips: [
       'Store it in the fridge, at the back rather than in the door',
       'Keep it sealed when not being used',
@@ -29,7 +31,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Bread',
-    //image: breadImg,
+    image: breadImg,
+    colour: '#E8C99B',
     storage_tips: [
       'Keep it in a cool, dry bread bin, not the fridge',
       'Freeze half the loaf on the day you buy it',
@@ -39,7 +42,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Bananas',
-    //image: bananaImg,
+    image: bananaImg,
+    colour: '#FFF59D',
     storage_tips: [
       'Keep them at room temperature, away from other fruit',
       'Separate them from the bunch to slow down ripening',
@@ -49,7 +53,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Apples',
-    //image: appleImg,
+    image: appleImg,
+    colour: '#DDF1E4',
     storage_tips: [
       'Keep them in the fridge to stay crisp for longer',
       'Store them away from other fruit and vegetables',
@@ -59,7 +64,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Carrots',
-    //image:carrotImg,
+    image: carrotImg,
+    colour: '#FCD9A8',
     storage_tips: [
       'Cut off any green tops before storing',
       'Keep them in the fridge in a bag or container',
@@ -69,7 +75,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Potatoes',
-    //image: potatoImg,    
+    image: potatoImg,
+    colour: '#D9C7A8',   
     storage_tips: [
       'Keep them in a cool, dark, dry place, not the fridge',
       'Store them away from light so they do not turn green',
@@ -79,7 +86,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Eggs',
-    //image: eggImg,    
+    image: eggImg,
+    colour: '#F6E7CF',    
     storage_tips: [
       'Keep them in the fridge in their box',
       'Check the best before date on the box',
@@ -89,7 +97,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Chicken',
-    //image: chickenImg,    
+    image: chickenImg,   
+    colour: '#F3D9C4', 
     storage_tips: [
       'Keep raw chicken covered on the bottom shelf of the fridge',
       'Cook it or freeze it before the use-by date',
@@ -99,7 +108,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Cheese',
-    //image: cheeseImg,
+    image: cheeseImg,
+    colour: '#FFE082',
     storage_tips: [
       'Wrap it in baking paper or keep it in an airtight container',
       'Store it in the fridge',
@@ -109,7 +119,8 @@ export const foods: Food[] = [
   },
   {
     name: 'Tomatoes',
-    //image: tomatoImg,
+    image: tomatoImg,
+    colour: '#F8CFC8',
     storage_tips: [
       'Keep them at room temperature, out of direct sun',
       'Move very ripe ones to the fridge to slow them down',

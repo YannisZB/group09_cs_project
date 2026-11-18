@@ -1,15 +1,18 @@
 import './food_usage.css'
 import { foods } from '../data/food_data'
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 
 function FoodUsage() {
     const [index, setIndex] = useState(0)
     const [search, setSearch] = useState('')
     const food = foods[index]
 
+// remove spaces and changes any capitls to lowercase
     const searchTerm = search.trim().toLowerCase()
     const result = foods.find((f) => f.name.toLowerCase().includes(searchTerm))
 
+//goes to the next food item in the array, if it reaches the end of the array it goes back to the start
 function nextFood() {
     if (index === foods.length - 1) {
       setIndex(0)
@@ -18,6 +21,7 @@ function nextFood() {
     }
   }
 
+//goes to the previous food item in the array, if it reaches the start of the array it goes back to the end
 function previousFood() {
     if (index === 0) {
       setIndex(foods.length - 1)
@@ -25,6 +29,9 @@ function previousFood() {
       setIndex(index - 1)
     }
   }
+
+//sets the background colour of the resulting card to the colour of the food item searched, sets to white while nothing is searched.
+const resultColour = searchTerm !== '' && result ? result.colour : 'white'  
 
 return (
     <main className="FU">
@@ -35,15 +42,9 @@ return (
             </p>
 
             <div className="FU-scrollthrough">
-                <div className="FU-card">
-                    {food.image ? (
+                <div className="FU-card" style={{ background: food.colour }}>
                     <img className="FU-image" src={food.image} alt="" />
-                    ) : (
-                    <div className="FU-image FU-placeholder" aria-hidden="true">
-                        {food.name[0]}
-                </div>
-                )}
-                
+
                 <div className="FU-card-text">
                     <h2>{food.name}</h2>
                     <ul>
@@ -75,12 +76,22 @@ return (
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search food item"
             />
+
+            <select 
+                value={searchTerm}
+                onChange={(e) => setSearch(e.target.value)}
+            >
+                <option value="">or select from this list</option>
+                {foods.map((f) => (
+                    <option key={f.name} value={f.name}>{f.name} </option>
+                ))}
+            </select>
         </section>
 
         <section className="FU-usage_tips">
-            <div className="FU-card FU-result-card">
+            <div className="FU-card FU-result-card" style ={{ background: resultColour }}>
                 {searchTerm === '' ? (
-                    <p>Please enter a search term.</p>
+                    <p>Please type the name of a food item to search.</p>
                 ) : result ? (
                 <>
                     <img className="FU-image" src={result.image} alt="" />
@@ -94,10 +105,21 @@ return (
                     </div>
                 </>
                 ) : (
-                    <p>No results found.</p>
+                    <p>Sorry!!! This food item is not in our database, please try again and search for a different item. 
+                        <br />
+                        <br />
+                        Or select the drop down list to view all included items</p>
                 )}
             </div>
         </section>
+        <div className="FU-previous-next-buttons">
+            <Link to="/info" className="FU-button FU-previous">
+            &larr; Previous
+            </Link>
+            <Link to="/recycling" className="FU-button FU-next">
+            Next &rarr;
+            </Link>
+        </div>
     </main>
   )
 }

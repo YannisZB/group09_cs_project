@@ -1,21 +1,27 @@
+/* Food Usage Page CSS */
+/* Adds space between navbar and page content*/
 .FU {
   margin-top: 24px;
 }
 
+/* Styles title, top text and scroll through lessons */
 .FU-topsection {
   text-align: center;
 }
 
+/* Food usage title */
 .FU-topsection h1 {
   font-size: 34px;
   margin: 0 0 8px;
 }
 
+/* Intro text */
 .FU-topsection p {
   font-size: 18px;
   margin: 0 0 24px;
 }
 
+/* Styles the card for the scroll through lessons */
 .FU-card {
   display: flex;
   flex-wrap: wrap;
@@ -28,12 +34,14 @@
   text-align: left;
 }
 
+/* food item image within the card */
 .FU-image {
   width: 120px;
   height: 120px;
   flex-shrink: 0;
 }
 
+/* food item text and bullet points */
 .FU-card-text {
   flex: 1 1 260px;
 }
@@ -54,6 +62,11 @@
   margin: 4px 0;
 }
 
+/* Adds space around the search bar */
+.FU-search {
+  margin-top: 24px;}
+
+/* Styles the buttons within the card that allow going back and forth between food items */
 .FU-controls {
   flex-basis: 100%;
   display: flex;
@@ -80,4 +93,36 @@
 
 .FU-result-card {
   min-height: 180px;
+}
+
+/* previous and next buttons */
+.FU-previous-next-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+.FU-button {
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  border-radius: var(--round-buttons);
+  text-decoration: none;
+  font-size: 18px;
+  color: var(--black);
+}
+
+.FU-previous {
+  border-color: var(--green);
+}
+
+.FU-previous:hover {
+  background: var(--green-card);
+}
+
+.FU-next {
+  background: var(--orange-button);
+}
+
+.FU-next:hover {
+  filter: brightness(0.93);
 }
