@@ -1,0 +1,83 @@
+.FU {
+  margin-top: 24px;
+}
+
+.FU-topsection {
+  text-align: center;
+}
+
+.FU-topsection h1 {
+  font-size: 34px;
+  margin: 0 0 8px;
+}
+
+.FU-topsection p {
+  font-size: 18px;
+  margin: 0 0 24px;
+}
+
+.FU-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 32px;
+  border: 1px solid var(--black);
+  border-radius: var(--round-card);
+  background: white;
+  text-align: left;
+}
+
+.FU-image {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.FU-card-text {
+  flex: 1 1 260px;
+}
+
+.FU-card-text h2 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.FU-card-text ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 18px;
+}
+
+.FU-card-text li {
+  margin: 4px 0;
+}
+
+.FU-controls {
+  flex-basis: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  font-weight: 700;
+}
+
+.FU-controls button {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--green);
+  border-radius: 50%;
+  background: white;
+  color: var(--green);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.FU-controls button:hover {
+  background: var(--green-card);
+}
+
+.FU-result-card {
+  min-height: 180px;
+}
