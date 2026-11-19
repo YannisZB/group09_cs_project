@@ -76,3 +76,38 @@
 .charity-link:hover {
   color: var(--green);
 }
+
+.charity-card {
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+/* the headline number for each charity */
+.charity-stat {
+  margin: 0;
+  font-weight: 600;
+  color: var(--green);
+  text-align: center;
+}
+
+.charity-link {
+  margin-top: auto;
+}
+
+/* the logo image sits inside the circle */
+.charity-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  background: #fff;
+  border: 1px solid var(--green-card);
+  padding: 6px;
+  overflow: hidden;
+}
+
+.charity-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
