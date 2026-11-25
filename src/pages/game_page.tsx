@@ -16,9 +16,12 @@ function Game_Page() {
     <main className="game">
 
         <section className="game-topsection">
-            <h1>*Food Waste Game Name*</h1>
+            <h1> The Food Waste Game</h1>
                 <p>
-                    *small intro to game*
+                    The food waste game is a game built to teach you about how to handle food in a less wasteful and safe way.
+                </p>
+                <p>
+                    The higher the score the better you've done!
                 </p>
 
             
