@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Unity, useUnityContext } from 'react-unity-webgl'
-import './game_page.css'
+import './game_pages.css'
 
 function Game_Page() {
     // Points at the Unity build files in public/unity/
@@ -26,27 +26,30 @@ function Game_Page() {
 
         <section className='game-midsection'>
             <div className="game-gamebox">
-                <p>
-                    *insert game here*    
-                </p>   
+                <section className="game-gamesection">
+                    {!isLoaded && (
+                        <p>Loading game... {Math.round(loadingProgression * 100)}%</p>
+                    )}
+
+                    <Unity unityProvider={unityProvider}
+                        style={{
+                            width: '100%',
+                            maxWidth: 960,
+                            aspectRatio: '16 / 9',
+                            visibility: isLoaded ? 'visible' : 'hidden',
+                        }}
+                    />
+                </section> 
             </div>
         </section>
 
-      <section className="game-gamesection">
-        {!isLoaded && (
-            <p>Loading game... {Math.round(loadingProgression * 100)}%</p>
-        )}
+        <section className='game-bottomsection'>
+            <Link to='/game_information'>
+                    click here to read more about the game!
+            </Link>
+        </section>
 
-        <Unity
-            unityProvider={unityProvider}
-            style={{
-                width: '100%',
-                maxWidth: 960,
-                aspectRatio: '16 / 9',
-                visibility: isLoaded ? 'visible' : 'hidden',
-            }}
-        />
-      </section>
+      
 
     </main>
 
