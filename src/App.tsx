@@ -7,6 +7,7 @@ import Game_Page from './pages/game_page.tsx'
 import Game_Information from './pages/game_information.tsx'
 import Recycling from './pages/recycling.tsx'
 import RecyclingTest from './pages/recyclingtest.tsx'
+import FoodUsage from './pages/foodusage.tsx'
 function App() {
   return (
     <div className="app">
@@ -15,6 +16,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/charities" element={<Charity />} />
         <Route path="/info" element={<Info />} />
+        <Route path="/food-usage" element={<FoodUsage />} />
         <Route path="/recycling" element={<Recycling />} />
         <Route path="/recycling-test" element={<RecyclingTest />} />
         <Route path='/game' element={<Game_Page/>} />
