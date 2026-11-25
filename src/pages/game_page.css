@@ -51,7 +51,11 @@
     position: relative;
 }
 
-.game-gamesection canvas {
-    display: block;
+.game,
+.game-gamesection {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
 }
 

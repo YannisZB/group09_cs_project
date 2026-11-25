@@ -49,8 +49,6 @@ function Game_Page() {
             </Link>
         </section>
 
-      
-
     </main>
 
     )
