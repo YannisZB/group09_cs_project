@@ -7,9 +7,9 @@ function Game_Page() {
     // If you named your build folder something other than FoodWasteGame, change the names here to match.
     const { unityProvider, isLoaded, loadingProgression } = useUnityContext({
         loaderUrl: '/unity/FoodWasteGame.loader.js',
-        dataUrl: '/unity/FoodWasteGame.data',
-        frameworkUrl: '/unity/FoodWasteGame.framework.js',
-        codeUrl: '/unity/FoodWasteGame.wasm',
+        dataUrl: '/unity/FoodWasteGame.data.gz',
+        frameworkUrl: '/unity/FoodWasteGame.framework.js.gz',
+        codeUrl: '/unity/FoodWasteGame.wasm.gz',
     })
 
     return(
