@@ -67,8 +67,13 @@
 }
 
 .recycling-lesson-text p {
-  margin: 0;
+  margin: 0 0 8px;
   font-size: 18px;
+}
+
+/* the last line does not need a gap under it */
+.recycling-lesson-text p:last-child {
+  margin-bottom: 0;
 }
 
 /* arrow that moves to the next lesson */
