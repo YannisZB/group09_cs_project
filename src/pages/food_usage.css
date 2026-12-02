@@ -62,9 +62,50 @@
   margin: 4px 0;
 }
 
-/* Adds space around the search bar */
+/* Adds space around the search bar and puts the search and dropdown next to each other */
+/* test */
 .FU-search {
-  margin-top: 24px;}
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;}
+
+.FU-search input {
+  flex: 1 1 220px;
+  padding: 12px 20px;
+  border: 2px solid var(--green);
+  border-radius: var(--round-buttons);
+  background: white;
+  color: var(--black);
+  font-size: 16px;
+}
+
+.FU-search input:focus-visible {
+  outline: var(--green);
+}
+
+.FU-search select {
+  padding: 12px 44px 12px 20px;
+  border: 2px solid var(--green);
+  border-radius: var(--round-buttons);
+  background-color: white;
+  color: var(--black);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.FU-search select:hover {
+  background-color: var(--green-card);
+}
+
+.FU-search select:focus-visible {
+  outline: var(--green);
+}
+
+
+
+
+
 
 /* Styles the buttons within the card that allow going back and forth between food items */
 .FU-controls {
