@@ -6,15 +6,20 @@ import { Link } from 'react-router-dom'
 function FoodUsage() {
     const [index, setIndex] = useState(0)
     const [search, setSearch] = useState('')
-    const food = foods[index]
+    const includedFoods = foods.filter((f) => f.included)
+    const sortedFoods = [...foods].sort((a, b) => a.name.localeCompare(b.name))
+    const food = includedFoods[index]
 
 // remove spaces and changes any capitls to lowercase
     const searchTerm = search.trim().toLowerCase()
-    const result = foods.find((f) => f.name.toLowerCase().includes(searchTerm))
+    const result =
+    foods.find((f) => f.name.toLowerCase() === searchTerm) ??
+    foods.find((f) => f.name.toLowerCase().startsWith(searchTerm)) ??
+    foods.find((f) => f.name.toLowerCase().includes(searchTerm))
 
 //goes to the next food item in the array, if it reaches the end of the array it goes back to the start
 function nextFood() {
-    if (index === foods.length - 1) {
+    if (index === includedFoods.length - 1) {
       setIndex(0)
     } else {
       setIndex(index + 1)
@@ -24,14 +29,14 @@ function nextFood() {
 //goes to the previous food item in the array, if it reaches the start of the array it goes back to the end
 function previousFood() {
     if (index === 0) {
-      setIndex(foods.length - 1)
+      setIndex(includedFoods.length - 1)
     } else {
       setIndex(index - 1)
     }
   }
 
 //sets the background colour of the resulting card to the colour of the food item searched, sets to white while nothing is searched.
-const resultColour = searchTerm !== '' && result ? result.colour : 'white'  
+const resultColour = searchTerm !== '' && result ? (result.colour ?? 'white') : 'white'  
 
 return (
     <main className="FU">
@@ -59,7 +64,7 @@ return (
                     &larr;
                     </button>
                 <span>
-                    Food {index + 1} of {foods.length}
+                    Food {index + 1} of {includedFoods.length}
                 </span>
                     <button onClick={nextFood}>
                         &rarr;
@@ -82,7 +87,7 @@ return (
                 onChange={(e) => setSearch(e.target.value)}
             >
                 <option value="">or select from this list</option>
-                {foods.map((f) => (
+                {sortedFoods.map((f) => (
                     <option key={f.name} value={f.name}>{f.name} </option>
                 ))}
             </select>
@@ -94,7 +99,7 @@ return (
                     <p>Please type the name of a food item to search.</p>
                 ) : result ? (
                 <>
-                    <img className="FU-image" src={result.image} alt="" />
+                    {result.image && <img className="FU-image" src={result.image} alt="" />}
                     <div className="FU-card-text">
                         <h2>{result.name}</h2>
                         <ul>
