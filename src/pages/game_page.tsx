@@ -52,6 +52,15 @@ function Game_Page() {
             </Link>
         </section>
 
+        <div className="FU-previous-next-buttons">
+            <Link to="/charities" className="FU-button FU-previous">
+            &larr; Previous
+            </Link>
+            <Link to="/" className="FU-button FU-next">
+            Next &rarr;
+            </Link>
+        </div>
+
     </main>
 
     )
