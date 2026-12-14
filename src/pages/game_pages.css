@@ -24,6 +24,11 @@
   flex-wrap: wrap;
   gap: 16px;
 }
+.game-return-button {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
 
 /* reused for back button in game_information */
 .game-button {
@@ -59,3 +64,8 @@
   padding: 0;
 }
 
+.screenshot {
+  border: 2px solid;
+  max-width: fit-content;
+  max-height: 500px;
+}

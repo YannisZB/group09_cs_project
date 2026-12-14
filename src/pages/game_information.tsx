@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import './game_pages.css'
+import screenshot from "../assets/food_game_screenshot.png"
 
 function Game_Information() {
     return(
@@ -11,9 +12,12 @@ function Game_Information() {
                     Explination of the game's educational features:
                 </h2>
                 <img
-                src="../assets/food_game_screenshot.png"
-                alt="Felix logo"
+                className='screenshot'
+                src={screenshot}
+                alt="screenshot of game"
+            
                 />
+                <section className='game-midsection'>
                 <p>
                     The food waste game is a game designed to help you learn some basic skills about how to reduce your own food waste!
                 </p>
@@ -75,8 +79,9 @@ function Game_Information() {
                     The final stage requires the user to place the items of rubbish in the generally correct bin (where most councils would have them).
                     Once all six have been correctly sorted the game finishes and the player is provided a final score and a log of the wrong actions made and what was wrong with the wrong actions.
                 </p>
+                </section>
 
-            <div className="game-topsection-button">
+            <div className="game-return-button">
                 <Link to="/game" className="game-button game-information-button">
                     Back to game!
                 </Link>
