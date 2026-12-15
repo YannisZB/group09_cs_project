@@ -1,0 +1,74 @@
+/* whole page: sections stacked with space between */
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* top section */
+.game-topsection h1 {
+  font-size: 34px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.game-topsection p {
+  max-width: 1100px;
+  margin: 0 0 20px;
+  font-size: 18px;
+}
+
+.game-topsection-button {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.game-return-button {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* reused for back button in game_information */
+.game-button {
+  padding: 22px 40px;
+  border: 2px solid transparent;
+  border-radius: var(--round-buttons);
+  text-decoration: none;
+  font-size: 18px;
+  color: var(--black);
+}
+
+.game-information-button {
+  background: var(--orange-button);
+}
+
+.game-information-button:hover {
+  filter: brightness(0.93);
+}
+
+.game-gamebox {
+    border: 2px solid;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.game,
+.game-gamesection {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.screenshot img{
+  border: 2px solid;
+  max-width: 45%;
+  float: right; margin: 0px 0px 15px 15px;
+}
+.screenshot{
+  text-align: right;
+}

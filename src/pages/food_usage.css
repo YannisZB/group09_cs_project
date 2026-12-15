@@ -1,0 +1,169 @@
+/* Food Usage Page CSS */
+/* Adds space between navbar and page content*/
+.FU {
+  margin-top: 24px;
+}
+
+/* Styles title, top text and scroll through lessons */
+.FU-topsection {
+  text-align: center;
+}
+
+/* Food usage title */
+.FU-topsection h1 {
+  font-size: 34px;
+  margin: 0 0 8px;
+}
+
+/* Intro text */
+.FU-topsection p {
+  font-size: 18px;
+  margin: 0 0 24px;
+}
+
+/* Styles the card for the scroll through lessons */
+.FU-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 32px;
+  border: 1px solid var(--black);
+  border-radius: var(--round-card);
+  background: white;
+  text-align: left;
+}
+
+/* food item image within the card */
+.FU-image {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+/* food item text and bullet points */
+.FU-card-text {
+  flex: 1 1 260px;
+}
+
+.FU-card-text h2 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.FU-card-text ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 18px;
+}
+
+.FU-card-text li {
+  margin: 4px 0;
+}
+
+/* Adds space around the search bar and puts the search and dropdown next to each other */
+/* test */
+.FU-search {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;}
+
+.FU-search input {
+  flex: 1 1 220px;
+  padding: 12px 20px;
+  border: 2px solid var(--green);
+  border-radius: var(--round-buttons);
+  background: white;
+  color: var(--black);
+  font-size: 16px;
+}
+
+.FU-search input:focus-visible {
+  outline: var(--green);
+}
+
+.FU-search select {
+  padding: 12px 44px 12px 20px;
+  border: 2px solid var(--green);
+  border-radius: var(--round-buttons);
+  background-color: white;
+  color: var(--black);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.FU-search select:hover {
+  background-color: var(--green-card);
+}
+
+.FU-search select:focus-visible {
+  outline: var(--green);
+}
+
+
+
+
+
+
+/* Styles the buttons within the card that allow going back and forth between food items */
+.FU-controls {
+  flex-basis: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  font-weight: 700;
+}
+
+.FU-controls button {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--green);
+  border-radius: 50%;
+  background: white;
+  color: var(--green);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.FU-controls button:hover {
+  background: var(--green-card);
+}
+
+.FU-result-card {
+  min-height: 180px;
+}
+
+/* previous and next buttons */
+.FU-previous-next-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+.FU-button {
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  border-radius: var(--round-buttons);
+  text-decoration: none;
+  font-size: 18px;
+  color: var(--black);
+}
+
+.FU-previous {
+  border-color: var(--green);
+}
+
+.FU-previous:hover {
+  background: var(--green-card);
+}
+
+.FU-next {
+  background: var(--orange-button);
+}
+
+.FU-next:hover {
+  filter: brightness(0.93);
+}
