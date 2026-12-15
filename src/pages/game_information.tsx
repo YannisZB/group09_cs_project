@@ -8,16 +8,15 @@ function Game_Information() {
 
         <section className="game-topsection">
             <h1>The Food Waste Game</h1>
+            <section className='game-midsection'>
+                <div    className='screenshot'>
+                    <img src={screenshot} alt="screenshot of game"/>
+                </div>
                 <h2>
                     Explination of the game's educational features:
                 </h2>
-                <img
-                className='screenshot'
-                src={screenshot}
-                alt="screenshot of game"
-            
-                />
-                <section className='game-midsection'>
+                
+                
                 <p>
                     The food waste game is a game designed to help you learn some basic skills about how to reduce your own food waste!
                 </p>
@@ -32,11 +31,15 @@ function Game_Information() {
                     This stage also teaches about the distinction between 'best before' and 'use by': in the UK 'use by' marks a strick date, after which using or eating that food item could lead to you getting ill;
                     while the 'best before' date marks when food might start losing flavour or lowering in quality instead of when it is unsafe to eat.
                 </p>
+
+            
                 <p>
                     The kitchen stage teaches you how to use up the food in a way that reduces the amount of food that goes off. 
                     Teaching you that by using food that is close to it's use by date, you to reduce the amount of food that will go off.
 
                 </p>
+            
+            
                 <p>
                     The bin stage teaches you how to dispose of food packaging generally. It is important to consider that what can be put in the recycling bin and what colour your bins are is dependent on what area of the UK you live in. 
                     for example:
@@ -79,7 +82,7 @@ function Game_Information() {
                     The final stage requires the user to place the items of rubbish in the generally correct bin (where most councils would have them).
                     Once all six have been correctly sorted the game finishes and the player is provided a final score and a log of the wrong actions made and what was wrong with the wrong actions.
                 </p>
-                </section>
+            </section>
 
             <div className="game-return-button">
                 <Link to="/game" className="game-button game-information-button">

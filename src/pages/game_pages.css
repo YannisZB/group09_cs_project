@@ -64,8 +64,11 @@
   padding: 0;
 }
 
-.screenshot {
+.screenshot img{
   border: 2px solid;
-  max-width: fit-content;
-  max-height: 500px;
+  max-width: 45%;
+  float: right; margin: 0px 0px 15px 15px;
+}
+.screenshot{
+  text-align: right;
 }
