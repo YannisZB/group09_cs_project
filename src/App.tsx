@@ -10,7 +10,7 @@ import RecyclingTest from './pages/recyclingtest.tsx'
 import FoodUsage from './pages/foodusage.tsx'
 function App() {
   return (
-    <div>
+    <div className="app">
       <NavBar />
       <Routes>
         <Route path="/" element={<Home />} />
