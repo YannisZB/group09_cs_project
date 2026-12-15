@@ -1,4 +1,5 @@
 import './info.css'
+import { Link } from 'react-router-dom'
 
 function Info() {
   return (
@@ -8,8 +9,8 @@ function Info() {
       <div className="info-cards">
         <div className="info-card info-card-orange">
           <p>
-            <strong className="info-stat">6 million tonnes</strong> of food was
-            thrown away by UK households in one year.
+            <strong className="info-stat">~6 million tonnes</strong> of useable food was
+            thrown away by UK households in 2021-2022, totalling <strong>£22.3 Billion</strong>
           </p>
           <p>
             <strong className="info-stat">£1,000</strong> is what wasted food
@@ -26,28 +27,42 @@ function Info() {
             <strong className="info-stat">210 kg</strong> is how much food the
             average UK household bins in a year.
           </p>
-          <p>
-            But it is getting better. Between 2021 and 2022 the household
-            food waste collected by councils fell by
-            <strong className="info-stat"> 9% </strong>
-            per person.
+          <p className='extra-padding'>
+            Approximately 39 million tonnes of food are purchased in the UK for home consumption, with a total of 10.2 million tonnes of household waste binned (useable and unuseable) <strong>more than a quarter of food is wasted in homes every year</strong>. 
           </p>
-          <p>Small changes at home really do add up.</p>
         </div>
+        
       </div>
+      <p className='small-text'>all figures from the <i>WRAP UK Food Waste & Food Surplus - KeyFacts</i><br/><a href='https://www.wrap.ngo/sites/default/files/2025-06/WRAP-UK-Food-Waste-and-Food-Surplus-Key-Facts-July-2025-v5.pdf'>click here for the full pdf if you want to learn more!</a></p>
 
       <section className="info-bottomtext">
         <p>
-          Most food waste does not happen in shops or restaurants, it happens
-          at home. Food that gets thrown away still used land, water, fuel and
-          someone's work to grow, package and deliver it, and all of that is
-          wasted too. When food rots in a bin it also gives off gases that warm
-          the planet. The good news is that household food waste is already
-          falling, and the habits that cause it are easy ones to change: storing
-          food properly, understanding date labels, and using up what you
-          already have.
+          Most food waste does not happen in shops or restaurants, it happens at home. 
+          With about 60% of all food waste in the UK in 2024 coming from households.<sup>*</sup>
+          <br/>
+
+          Food that gets thrown away still requires resources and work to grow, process and deliver it. 
+          When we throw away food that could have been used, all of that work is wasted. 
+          Food waste is not only a waste of farmer's, and other producer's, time and effort but it also impacts the enviroment. 
+          <br/>
+          In 2021-2022 WRAP reported that food waste caused 18 million tons of CO2 emisions (this covers everything from gasses released in the decompostition of food in landfill, to the carbon emisions it takes to make the food that never gets eaten)<sup>*</sup>
+          <br/>
+          While this is bad <strong>you</strong> can help by storing food properly, understanding date labels, and using up what you already have you can do your part in reducing food waste. 
+        </p>
+        <p className='small-text'>
+          <a href='https://commonslibrary.parliament.uk/research-briefings/cbp-7552/'><sup>*</sup>according to this 2024 goverment report</a>
+          <br/>
         </p>
       </section>
+
+      <div className="FU-previous-next-buttons">
+            <Link to="/" className="FU-button FU-previous">
+            &larr; Previous
+            </Link>
+            <Link to="/food-usage" className="FU-button FU-next">
+            Next &rarr;
+            </Link>
+        </div>
 
     </main>
   )

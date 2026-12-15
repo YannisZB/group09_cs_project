@@ -1,4 +1,5 @@
 import './charity.css'
+import { Link } from 'react-router-dom'
 
 function Charity() {
   return (
@@ -126,6 +127,16 @@ function Charity() {
         </div>
 
       </div>
+
+      <div className="FU-previous-next-buttons">
+            <Link to="/recycling" className="FU-button FU-previous">
+            &larr; Previous
+            </Link>
+            <Link to="/game" className="FU-button FU-next">
+            Next &rarr;
+            </Link>
+        </div>
+
     </main>
   )
 }

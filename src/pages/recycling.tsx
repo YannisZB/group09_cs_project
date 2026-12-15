@@ -82,7 +82,7 @@ function Recycling() {
         <Link to="/info" className="recycling-button recycling-previous">
           &larr; Previous
         </Link>
-        <Link to="/recycling-test" className="recycling-button recycling-next">
+        <Link to="/charities" className="recycling-button recycling-next">
           Next &rarr;
         </Link>
       </div>
