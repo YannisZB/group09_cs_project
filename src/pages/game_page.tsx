@@ -57,7 +57,7 @@ function Game_Page() {
             &larr; Previous
             </Link>
             <Link to="/" className="FU-button FU-next">
-            Next &rarr;
+            To Home
             </Link>
         </div>
 
